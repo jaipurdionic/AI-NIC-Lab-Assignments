@@ -1,0 +1,17 @@
+SAMPLE DOCUMENT — training ke liye banaya gaya hai, asal sarkari circular nahi hai.
+Document: GFR Purchase Procedure (Sample)
+
+Section 2.1 — Zaroorat pakki karna
+Koi bhi kharid se pehle zaroorat aur budget ki uplabdhata (availability) pakki ki jayegi. Bina budget approval ke kharid shuru nahi hogi.
+
+Section 2.2 — Rate pata karna
+Kharid se pehle bazaar se rate pata kiye jayenge taaki daam sahi (reasonable) ho. Rate ki jaankari file par rakhi jayegi.
+
+Section 2.3 — GeM par kharid
+Jo cheez Government e-Marketplace (GeM) par milti hai, wo pehle GeM se kharidne ki koshish hogi. GeM par na mile to wajah file par likhi jayegi.
+
+Section 2.4 — Bill aur payment
+Saman milne ke baad uski jaanch (inspection) hogi, phir bill pass hoga. Payment sirf bill pass hone ke baad hi hoga.
+
+Section 2.5 — Record
+Kharid ka poora record — approval, rate, order, bill — file mein rakha jayega taaki baad mein audit ho sake.
